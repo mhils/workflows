@@ -51,6 +51,6 @@ jobs:
           python-version-file: ${{ inputs.python-version-file || (inputs.python-version == '' && hashFiles('.github/python-version.txt') != '' && '.github/python-version.txt') || '' }}
 
       - name: Install tox from PyPI
-        uses: install-pinned/tox@f190bca130d747c3ebfbc045954d5681934342fc  # 4.4.5
+        uses: install-pinned/tox@b256561245234ff7726c3a3db2b5052ad6067aca  # 4.4.5
 
       - run: ${{ inputs.cmd }}
